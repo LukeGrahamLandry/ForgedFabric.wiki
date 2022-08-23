@@ -1,5 +1,5 @@
 
-### [Home](https://github.com/LukeGrahamLandry/ForgedFabric/Home)
+### [Home](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Home)
 
 - About
    - [Structure](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Structure)
