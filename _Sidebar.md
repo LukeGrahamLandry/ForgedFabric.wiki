@@ -3,6 +3,7 @@
    - [Porting](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Porting)
    - [Change Log](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Changelog)
    - [Examples](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Examples)
+   - [Auto Port Script](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Auto-Port-Script)
 - Dev Log
    - [Fixes](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Fixes)
    - [Experiments](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Experiments)
