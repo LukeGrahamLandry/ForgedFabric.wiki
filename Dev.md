@@ -1,0 +1,23 @@
+# Solutions to problems during development
+
+### NoSuchFieldError/NoSuchMethodError on fabric api classes
+
+> They must be reimplemented in ForgedFabric with exactly the same signature. That's what the VM cares about
+
+### ModelPredicateProviderRegistry patch
+
+Forge renames one version of the register method to registerGeneric.
+
+> Just implement `FabricModelPredicateProviderRegistry` and make mods use that instead of the vanilla version
+
+### Architectury incompatibility
+
+Anything that uses Architectury ExpectPlatform is incompatible because it detects the loader by seeing if it can find `net.fabricmc.loader.api.FabricLoader` so it tries to load whatever.fabric.WhateverImpl but that check happens in a generated class so it doesnt depend on their api but I can't mixin to every mod's version of `architectury_inject_FTBQuests1165_common_49eeee4dc6e446f598ef468ed50261c9.PlatformMethods#getModLoader` and anyway that hash is different every version. Only thing I can think of is just don't expose that class and use something else to detect loaded mods
+
+I'm proud of this because I set out to mimic fabric so its mods could run on forge with as few changes as possible and accidentally tricked one of the most popular systems for developing multi-platform mods into thinking it really was running on fabric.
+
+> I just don't provide FabricLoader but this removes the way that mods check what other mods are loaded by mod id. 
+
+### forge clearing byte buffers
+
+
