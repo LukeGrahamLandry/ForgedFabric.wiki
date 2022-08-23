@@ -8,6 +8,7 @@ What parts of the Fabric API have been implemented by ForgedFabric in each versi
 Loader
 - `ClientModInitializer`
 - `ModInitializer`
+- `FabricLoader`
 
 Events
 - `ServerLifecycleEvents$ServerStarted`
@@ -27,7 +28,12 @@ Networking
 ZsoltMolnarrr/TinyConfig
 - `ConfigManager`
 
-## dev
+## 0.0.2
 
-REMOVED
-- `FabricLoader`
+- stop requiring mods to manually register their packets
+- remove EventRegistry and rely on forge's annotations to register events 
+
+## 0.0.3
+
+- Move `FabricLoader` to `.fake` package to fix incompatibility with Architectury 
+- Allow mods to cache packet data by only sending a copy to forge
