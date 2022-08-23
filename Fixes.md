@@ -18,8 +18,14 @@ I'm proud of this because I set out to mimic fabric so its mods could run on for
 
 > I added `.fake` to the package name of `FabricLoader` but this means mods must change their code where they implement this so I'd like to have a better solution 
 
-### forge clearing byte buffers
+### Forge clearing byte buffers
 
 After forge sends a byte buffer over the network it seems to clear it. This is a problem for mods that try to cache their encoded packets (like Better Combat). 
 
 > I just call .copy() on the byte buffers in the networking `send` implementations before passing it to forge
+
+### Forge locking registries
+
+Forge only allows things to be registered at certain times and generally doesn't let you call `Registry#register` directly.
+
+> Currently I provide `FFPlatformHelper#register` which can replace any calls to `Registry#register`. Multiplatform mods can use ExpectPlatform to choose between them
