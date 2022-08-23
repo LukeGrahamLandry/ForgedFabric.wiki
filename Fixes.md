@@ -8,7 +8,7 @@ Problems solved during the development of ForgedFabric. Recorded in the hopes of
 
 Forge renames one version of the register method to registerGeneric.
 
-> Just implement `FabricModelPredicateProviderRegistry` and make mods use that instead of the vanilla version
+> I just implement `FabricModelPredicateProviderRegistry` and make mods use that instead of the vanilla version
 
 ### Architectury incompatibility
 
@@ -16,10 +16,10 @@ Anything that uses Architectury ExpectPlatform is incompatible because it detect
 
 I'm proud of this because I set out to mimic fabric so its mods could run on forge with as few changes as possible and accidentally tricked one of the most popular systems for developing multi-platform mods into thinking it really was running on fabric.
 
-> I just don't provide FabricLoader but this removes the way that mods check what other mods are loaded by mod id. 
+> I added `.fake` to the package name of `FabricLoader` but this means mods must change their code where they implement this so I'd like to have a better solution 
 
 ### forge clearing byte buffers
 
 After forge sends a byte buffer over the network it seems to clear it. This is a problem for mods that try to cache their encoded packets (like Better Combat). 
 
-> I just call .copy on the byte buffers in the networking `send` implementations before passing it to forge
+> I just call .copy() on the byte buffers in the networking `send` implementations before passing it to forge
