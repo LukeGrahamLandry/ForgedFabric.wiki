@@ -1,2 +1,2 @@
 - generate a main class with the `@Mod` annotation that calls your mod initializers 
-- replace calls to `Registry#register`
+- replace calls to `Registry#register` and redirect to deferred registers
