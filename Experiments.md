@@ -1,5 +1,3 @@
-# Experiments During Development
-
 ## Using built fabric mod as a library for common code
 
 Ideally I wouldn't even have to recompile th
