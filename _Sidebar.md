@@ -1,7 +1,4 @@
-
-### [Home](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Home)
-
-- About
+- [Home](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Home)
    - [Structure](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Structure)
    - [Porting](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Porting)
    - [Change Log](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Changelog)
