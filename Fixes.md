@@ -1,4 +1,4 @@
-# Problems solved during the development of ForgedFabric
+Problems solved during the development of ForgedFabric. Recorded in the hopes of learning from my past mistakes.
 
 ### NoSuchFieldError/NoSuchMethodError on fabric api classes
 
