@@ -26,6 +26,6 @@ After forge sends a byte buffer over the network it seems to clear it. This is a
 
 ### Forge locking registries
 
-Forge only allows things to be registered at certain times and generally doesn't let you call `Registry#register` directly.
+Forge only allows things to be registered at certain times and doesn't let you call `Registry#register` directly.
 
-> Currently I provide `FFPlatformHelper#register` which can replace any calls to `Registry#register`. Multiplatform mods can use ExpectPlatform to choose between them
+> Currently I provide `FFPlatformHelper#register` which can replace any calls to `Registry#register` to redirect them to a deferred register that forge can deal with. Multiplatform mods can use ExpectPlatform to choose between them
