@@ -1,4 +1,4 @@
-# Solutions to problems during development
+# Problems solved during the development of ForgedFabric
 
 ### NoSuchFieldError/NoSuchMethodError on fabric api classes
 
@@ -20,4 +20,6 @@ I'm proud of this because I set out to mimic fabric so its mods could run on for
 
 ### forge clearing byte buffers
 
+After forge sends a byte buffer over the network it seems to clear it. This is a problem for mods that try to cache their encoded packets (like Better Combat). 
 
+> I just call .copy on the byte buffers in the networking `send` implementations before passing it to forge
