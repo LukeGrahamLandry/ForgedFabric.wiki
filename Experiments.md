@@ -11,4 +11,4 @@ Perhaps this limitation is a positive for licensing concerns. Since creating a f
 Forge locks the registries at certain times so what if when the fabric code made a call to Registry#register, a mixin intercepted that and redirected it to a forge DeferredRegister if it was called to early. Create the DeferredRegister dynamically with the mod id from the Identifier argument. 
 
 - when am i confident that all the DeferredRegisters that will be created are ready is also after all the mod's initializers have had a chance to register their things
-- what is the method signature of a method with a generic parameter with no bound? when i was testing this my mixins weren't running properly for other reasons so i should take another look 
+- what is the method signature of a method with a generic parameter with no bound? I feel like the type should just be Object. when i was testing this my mixins weren't running properly for other reasons so i should take another look
