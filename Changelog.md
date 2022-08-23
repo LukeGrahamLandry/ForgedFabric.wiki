@@ -1,7 +1,4 @@
-# Changelog
-
 What parts of the Fabric API have been implemented by ForgedFabric in each version.  
-
 
 ## 0.0.1
 
