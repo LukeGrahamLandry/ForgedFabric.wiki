@@ -9,3 +9,5 @@ Also, interfaces must be in the same package/class as they are in the fabric api
 Make sure the return types of methods are the same! Even though the result is never used by the mod, `ServerPlayNetworking#registerGlobalReceiver` must return a boolean or the method will not be recognized. 
 
 ForgedFabric may be added to your project as a dependency. Take care that event handlers get registered properly when shadowed. 
+
+I should eventually split the project into modules the same way the fabric api is setup but I'm not in the mood to fight with gradle about it currently. Would be the first step into being a real fork so I can merge things easily as the fabric api gets updates. 
