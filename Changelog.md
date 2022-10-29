@@ -41,5 +41,9 @@ FFPlatformHelper
 - register
 
 Events
-- `LootTableEvents#Modify`
 - `CommandRegistrationCallback`
+
+## 0.0.5
+
+ZsoltMolnarrr/TinyConfig
+- update to 2.1.0
