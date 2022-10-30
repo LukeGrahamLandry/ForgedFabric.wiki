@@ -15,4 +15,4 @@ Info about porting fabric mods to forge.
 - you must manually call your ModInitializer and ClientModInitializer from your forge mod
 - forge must load `FabricOnForgeMod` as a mod, be careful when shadowing
 - if you include the library in your jar, make sure to `relocate` all my packages so your mod doesn't conflict with this or others that try to do the same thing
-- you must append `.fake` to the package name in the import of FabricLoader (see [fixes](https://github.com/LukeGrahamLandry/ForgedFabric/wiki/Fixes) about Architectury incompatibility) 
+- you must append `.fake` to the package name in the import of FabricLoader (see [fixes](Fixes) about Architectury incompatibility) 
