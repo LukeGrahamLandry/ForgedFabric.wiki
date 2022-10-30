@@ -3,14 +3,17 @@ What parts of the Fabric API have been implemented by ForgedFabric in each versi
 ## 0.0.5
 
 ZsoltMolnarrr/TinyConfig
+
 - update to 2.1.0
 
 ## 0.0.4
 
 FFPlatformHelper
+
 - register
 
 Events
+
 - `CommandRegistrationCallback`
 
 ## 0.0.3
@@ -26,11 +29,13 @@ Events
 ## 0.0.1
 
 Loader
+
 - `ClientModInitializer`
 - `ModInitializer`
 - `FabricLoader`
 
 Events
+
 - `ServerLifecycleEvents$ServerStarted`
 - `ClientLifecycleEvents$ClientStarted`
 - `ItemTooltipCallback`
@@ -40,11 +45,13 @@ Events
 - `KeyBindingHelper`
 
 Networking
+
 - `ClientPlayNetworking#registerGlobalReceiver` & `ClientPlayNetworking#send`
 - `ServerPlayNetworking#regsisterGlobalReceiver` & `ClientPlayNetworking#send`
 - `PacketByteBufs#create`
 - `PlayerLookup#tracking` & `PlayerLookup#around`
 
 ZsoltMolnarrr/TinyConfig
+
 - `ConfigManager` 
 
