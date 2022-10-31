@@ -1,6 +1,6 @@
 What parts of the Fabric API have been implemented by ForgedFabric in each version.  
 
-## 0.0.7 (dev)
+## unreleased
 
 - only fire hud render event for ElementType.ALL which fixes a texture state leak in my combat roll fork 
 
