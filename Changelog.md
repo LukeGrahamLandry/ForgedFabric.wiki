@@ -1,5 +1,9 @@
 What parts of the Fabric API have been implemented by ForgedFabric in each version.  
 
+## 0.0.7 (dev)
+
+- only fire hud render event for ElementType.ALL which fixes a texture state leak in my combat roll fork 
+
 ## 0.0.6
 
 - correctly report to forge when a packet is unhandled instead of crashing if you don't declare a handler
