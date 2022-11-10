@@ -2,8 +2,8 @@ Instead of forcing players to install lots of little libraries when you want to 
 
 ## Alternatives
 
-- jarjar: forge adds native support for loading bundled mods this way in 1.19
-- shadow: you can access a mod's code but they won't be loaded as a mod so event listener annotations, assets and mixins will not be processed 
+- jarjar: forge adds native support for loading bundled mods this way in 1.19+
+- shadow: you can access a mod's code but Forge won't load it as a mod so event listener annotations, assets and mixins will not be processed 
 
 ## Usage 
 
