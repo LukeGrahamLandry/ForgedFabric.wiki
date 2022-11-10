@@ -4,6 +4,8 @@
    - [Change Log](Changelog)
    - [Examples](Examples)
    - [Auto Port Script](Auto-Port-Script)
+- Utilities
+   - [Dependency Bundling](Dependency-Bundling)
 - Dev Log
    - [Fixes](Fixes)
    - [Experiments](Experiments)
