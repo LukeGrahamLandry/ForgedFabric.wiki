@@ -1,4 +1,6 @@
-Instead of forcing players to install lots of little libraries when you want to reuse code between projects, ForgedFabric provides a system for bundling multiple mods in one jar file. (implemented in 0.0.8+)
+> this is mostly just an experiment. I might remove it cause it seems a big ugly to me 
+
+Instead of forcing players to install lots of little libraries when you want to reuse code between projects, ForgedFabric provides a system for bundling multiple mods in one jar file.
 
 ## Alternatives
 
